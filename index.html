@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estéfano Ybarra | Portafolio Interactivo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <main class="bento-grid">
+
+    <!-- 1. TARJETA DE PERFIL (2 columnas) -->
+    <section class="card span-2 profile-card">
+      <div class="badge">Disponible para trabajar</div>
+      <h1>Estéfano Ybarra</h1>
+      <h2>Desarrollador Web Full-Stack & Estudiante de Ing. en Informática</h2>
+      <p>
+        Enfocado en desarrollo web, bases de datos relacionales y programación estructurada/POO. 
+        Probá los módulos interactivos de este panel para ver mi código en acción.
+      </p>
+      <div class="links">
+        <a href="assets/docs/CV-Estefano-Ybarra.pdf" download="CV-Estefano-Ybarra.pdf" class="btn btn-primary">
+            Descargar CV (PDF)
+        </a>
+        <a href="https://github.com/estefanoybarra" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/estefano-ybarra/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            LinkedIn
+        </a>
+        </div>
+    </section>
+
+    <!-- 2. LABORATORIO CSS EN VIVO (1 columna) -->
+    <section class="card css-lab-card">
+      <h3>🎨 CSS en Vivo</h3>
+      <p class="subtitle">Modificá las variables CSS de toda la web:</p>
+      
+      <label class="control">
+        <span>Color de acento</span>
+        <input type="color" id="accent-picker" value="#00ffff">
+      </label>
+
+      <label class="control">
+        <span>Bordes (<span id="radius-val">16px</span>)</span>
+        <input type="range" id="radius-slider" min="0" max="32" value="16">
+      </label>
+    </section>
+
+    <!-- 3. CALCULADORA DE PROGRAMADOR (1 columna) -->
+    <section class="card calc-card">
+      <h3>🔢 Conversor de Bases</h3>
+      <p class="subtitle">Arquitectura de Computadoras:</p>
+      <input type="number" id="dec-input" placeholder="Ingresá un número decimal..." min="0">
+      <div class="base-outputs">
+        <div><span>BIN:</span> <code id="bin-out">0000</code></div>
+        <div><span>HEX:</span> <code id="hex-out">0x0</code></div>
+      </div>
+    </section>
+
+    <!-- 4. VISUALIZADOR DE ESTRUCTURAS DE DATOS (2 columnas) -->
+    <section class="card span-2 ds-card">
+      <div class="card-header">
+        <h3>🌳 Estructura de Datos: Pila (Stack LIFO)</h3>
+        <div class="ds-controls">
+          <input type="text" id="stack-input" placeholder="Valor (ej. 42)" maxlength="6">
+          <button id="push-btn" class="btn btn-primary btn-sm">Push</button>
+          <button id="pop-btn" class="btn btn-outline btn-sm">Pop</button>
+        </div>
+      </div>
+      <div id="stack-visual" class="stack-container">
+        <span class="empty-msg">La pila está vacía. Hacé Push para apilar elementos.</span>
+      </div>
+    </section>
+
+    <!-- 5. SIMULADOR CRUD + SQL (2 columnas) -->
+    <section class="card span-2 sql-card">
+      <h3>🗄️ Mini CRUD + Consulta MySQL en Vivo</h3>
+      <form id="crud-form" class="crud-inputs">
+        <input type="text" id="item-name" placeholder="Nombre de tecnología (ej. PHP 8)" required>
+        <select id="item-cat">
+          <option value="Backend">Backend</option>
+          <option value="Frontend">Frontend</option>
+          <option value="Software">Software</option>
+        </select>
+        <button type="submit" class="btn btn-primary btn-sm">Insertar</button>
+      </form>
+      <pre class="sql-console"><code id="sql-output">-- Esperando acción...
+SELECT * FROM habilidades;</code></pre>
+      <ul id="crud-list" class="crud-list"></ul>
+    </section>
+
+    <!-- 6. REPOSITORIOS DESTACADOS (1 columna) -->
+    <section class="card repos-card">
+      <h3>💻 Código Fuente</h3>
+      <p class="subtitle">Proyectos fuera del navegador:</p>
+      <ul class="repo-list">
+        <li>
+          <strong>Sistema CRUD PHP/MySQL</strong>
+          <span>Sesiones, carrito y cookies</span>
+        </li>
+        <li>
+          <strong>Escáner CSV en C# (.NET)</strong>
+          <span>Lectura de metadatos de archivos</span>
+        </li>
+        <li>
+          <strong>Grafos y Árboles en C++</strong>
+          <span>BFS, DFS y punteros</span>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+ <script src="js/main.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/datastruct.js"></script>
+  <script src="js/crud-sql.js"></script>
+</body>
+</html>
